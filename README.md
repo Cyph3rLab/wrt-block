@@ -135,7 +135,7 @@ nftables 的钩子按 **priority 数值升序**执行：
 ```sh
 # 在路由器上执行
 cd /tmp
-wget -O wrt-block-install.sh https://raw.githubusercontent.com/<你的用户名>/wrt-block/main/wrt-block-install.sh
+wget -O wrt-block-install.sh https://raw.githubusercontent.com/Cyph3rLab/wrt-block/main/wrt-block-install.sh
 sh wrt-block-install.sh
 ```
 
